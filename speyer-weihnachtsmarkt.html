@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Acht Stationen durch den 51. Speyerer Weihnachts- und Neujahrsmarkt 2026–2027: Lichtkunst, Pyramide, Kinderbackstube, Partnerstädte und Kunsthandwerk.">
+<title>Speyer · Weihnachts- und Neujahrsmarkt 2026–2027</title>
+<script>
+  (() => {
+    const param = new URLSearchParams(window.location.search).get("scoutTheme");
+    const theme =
+      param || (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+    document.documentElement.setAttribute("data-theme", theme);
+  })();
+</script>
+<style>
+:root {
+  color-scheme: light;
+  --cp-bg: #f7f4ef;
+  --cp-bg-elevated: #fcfbf8;
+  --cp-surface: #ffffff;
+  --cp-surface-soft: #f5f5f5;
+  --cp-border: #dedede;
+  --cp-border-strong: #919191;
+  --cp-text: #242424;
+  --cp-text-muted: #5c5c5c;
+  --cp-text-soft: #6f6f6f;
+  --cp-accent: #b11f4b;
+  --cp-accent-hover: #9a1a41;
+  --cp-accent-soft: rgba(177, 31, 75, 0.08);
+  --cp-accent-fg: #ffffff;
+  --cp-success: #16a34a;
+  --cp-danger: #dc2626;
+  --cp-warning: #f59e0b;
+  --cp-link: #0078d4;
+  --cp-shadow: 0 18px 48px rgba(0, 0, 0, 0.12);
+  --cp-overlay: rgba(255, 255, 255, 0.8);
+  --cp-panel: rgba(255, 255, 255, 0.86);
+  --cp-panel-strong: rgba(255, 255, 255, 0.96);
+  --cp-sheen: rgba(255, 255, 255, 0.55);
+  --cp-highlight: rgba(177, 31, 75, 0.12);
+}
+html[data-theme="dark"] {
+  color-scheme: dark;
+  --cp-bg: #3d3b3a;
+  --cp-bg-elevated: #343231;
+  --cp-surface: #292929;
+  --cp-surface-soft: #2e2e2e;
+  --cp-border: #474747;
+  --cp-border-strong: #5f5f5f;
+  --cp-text: #dedede;
+  --cp-text-muted: #919191;
+  --cp-text-soft: #b0b0b0;
+  --cp-accent: #fd8ea1;
+  --cp-accent-hover: #fb7b91;
+  --cp-accent-soft: rgba(253, 142, 161, 0.14);
+  --cp-accent-fg: #1a1a1a;
+  --cp-success: #4ade80;
+  --cp-danger: #f87171;
+  --cp-warning: #fbbf24;
+  --cp-link: #4da6ff;
+  --cp-shadow: 0 18px 48px rgba(0, 0, 0, 0.32);
+  --cp-overlay: rgba(41, 41, 41, 0.88);
+  --cp-panel: rgba(41, 41, 41, 0.72);
+  --cp-panel-strong: rgba(41, 41, 41, 0.96);
+  --cp-sheen: rgba(255, 255, 255, 0.04);
+  --cp-highlight: rgba(253, 142, 161, 0.12);
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--cp-bg); color: var(--cp-text); font-family: "Segoe UI", Aptos, Calibri, -apple-system, BlinkMacSystemFont, sans-serif; line-height: 1.6; }
+a { color: var(--cp-link); overflow-wrap: anywhere; }
+button, summary { cursor: pointer; }
+button { font: inherit; }
+button, .maplinks a { border: 1px solid var(--cp-border-strong); border-radius: .625rem; padding: 8px 12px; background: var(--cp-surface); color: var(--cp-text); }
+button:hover:not(:disabled), .maplinks a:hover { background: var(--cp-accent-soft); border-color: var(--cp-accent); }
+button:disabled { opacity: .4; cursor: default; }
+:focus-visible { outline: 3px solid var(--cp-accent); outline-offset: 3px; }
+.wrap { max-width: 760px; margin: auto; padding: 24px 16px 40px; }
+.topbar, .nav { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+.season, .eyebrow, .sources { color: var(--cp-text-muted); font-size: .875rem; }
+h1 { font-size: clamp(1.75rem, 6vw, 2.5rem); line-height: 1.2; margin: 20px 0 12px; }
+h2 { font-size: clamp(1.5rem, 5vw, 2rem); line-height: 1.25; margin: 8px 0; }
+h3 { font-size: 1.125rem; margin: 0 0 8px; }
+p { margin: 12px 0; }
+.intro { color: var(--cp-text-muted); }
+details, .station { border: 1px solid var(--cp-border); background: var(--cp-surface); border-radius: 16px; padding: 20px; margin: 20px 0; }
+summary { font-weight: 600; }
+.route { display: flex; gap: 8px; flex-wrap: wrap; margin: 20px 0; }
+.route button { min-width: 44px; min-height: 44px; }
+.route button[aria-current="step"] { background: var(--cp-accent); color: var(--cp-accent-fg); border-color: var(--cp-accent); }
+.route button.done { border-color: var(--cp-accent); }
+.station[hidden] { display: none; }
+.subtitle { color: var(--cp-text-muted); margin-top: 4px; }
+.facts { padding-left: 20px; }
+.facts li { margin-bottom: 12px; }
+.story { background: var(--cp-accent-soft); border-left: 3px solid var(--cp-accent); padding: 16px; margin: 20px 0; }
+.story p { margin-bottom: 0; }
+.practical { border-top: 1px solid var(--cp-border); padding-top: 12px; }
+.maplinks { display: flex; flex-wrap: wrap; gap: 8px; margin: 16px 0; }
+.maplinks a { text-decoration: none; }
+.directions { color: var(--cp-text-muted); }
+.nav { border-top: 1px solid var(--cp-border); padding-top: 16px; }
+.nav[hidden] { display: none; }
+table { border-collapse: collapse; width: 100%; font-size: .9375rem; }
+th, td { text-align: left; vertical-align: top; padding: 8px 4px; border-bottom: 1px solid var(--cp-border); }
+th { color: var(--cp-text-muted); }
+footer { font-size: .875rem; color: var(--cp-text-muted); }
+@media (max-width: 480px) { .wrap { padding: 16px 12px 24px; } .station, details { padding: 16px; } }
+@media print {
+  .wrap { max-width: none; }
+  .station[hidden] { display: block; }
+  .route, .nav, .maplinks { display: none; }
+  .station { break-inside: avoid; }
+}
+</style>
+<noscript><style>.station[hidden] { display: block; }</style></noscript>
+</head>
+<body>
+<main class="wrap">
+  <div class="topbar">
+    <a href="index.html">← Alle Rundgänge</a>
+    <span class="season">23. November 2026 – 10. Januar 2027</span>
+  </div>
+  <header>
+    <h1>Speyers Weihnachts- und Neujahrsmarkt</h1>
+    <p class="intro">Nummer 51: ein Stadttor als Leinwand, eine 13 Meter hohe Pyramide und ein Markt, der Weihnachten überdauert. Acht Stationen, ca. 75–90 Minuten mit kurzen Pausen; Wartezeiten, Einkehr und Lichtshow kommen hinzu.</p>
+    <p>Start und Ziel: Altpörtel. Über Stadthaus, Geschirrplätzel und Maximilianstraße 99 geht es zum Historischen Rathaus, in die Handwerkshöfe und zur Dreifaltigkeitskirche. Danach führt der Rückweg zum Tor. Die Karte dient jeweils zur Orientierung am benannten Ort, nicht zur metergenauen Ortung temporärer Stände.</p>
+  </header>
+
+  <details id="visit-info" open>
+    <summary>Vor dem Start · Zeiten, Termine und Hilfe</summary>
+    <p>Der Hauptmarkt liegt auf der Maximilianstraße zwischen Stadthaus und Altpörtel sowie in angrenzenden Bereichen. Am besten passt dieser Rundgang zu einem Adventswochenende: Kinderbackstube, Partnerstädte und Kunsthandwerk enden früher als der Hauptmarkt. Im Januar bleiben die Stationen als Erzählorte interessant, auch wenn einzelne Angebote bereits beendet sind.</p>
+    <table>
+      <caption>Veröffentlichtes Programm 2026–2027</caption>
+      <thead><tr><th scope="col">Tag</th><th scope="col">Gastronomie / Marktzeiten</th></tr></thead>
+      <tbody>
+        <tr><td>Mo–Do und So</td><td>11–21 Uhr</td></tr>
+        <tr><td>Fr und Sa</td><td>11–22 Uhr</td></tr>
+        <tr><td>24. Dezember</td><td>10–13 Uhr</td></tr>
+        <tr><td>25. und 26. Dezember</td><td>geschlossen</td></tr>
+        <tr><td>31. Dezember</td><td>11–15 Uhr</td></tr>
+        <tr><td>1. Januar</td><td>13–22 Uhr</td></tr>
+      </tbody>
+    </table>
+    <p>Verkaufsstände schließen regulär um 20 Uhr, an den verkürzten Feiertagen früher. Lichtmapping: regulär 18 und 20 Uhr, freitags und samstags zusätzlich 21 Uhr, jeweils etwa zehn Minuten. An Schließ- und verkürzten Öffnungstagen keine Abendshow einplanen; die Durchführung vor Ort prüfen.</p>
+    <p>Eröffnung: 23. November, 18 Uhr am Altpörtel mit Oberbürgermeisterin Stefanie Seiler und der Stadtkapelle. Erste Hilfe: ASB im Historischen Rathaus. Tourist-Information: Maximilianstraße 13, winterlich Mo–Fr 9–17 Uhr, Sa 10–12 Uhr. Die Tour benötigt keinen Turmaufstieg. In den Höfen und im Gedränge Zugänge vor Ort prüfen.</p>
+    <p>Die Stadtbuslinien 561–569 sind an den Adventssamstagen 28. November sowie 5., 12. und 19. Dezember kostenlos. Linie 561 wird vom 13. November bis 13. Januar umgeleitet; Ersatzhalt „Königsplatz“ in der Ludwigstraße.</p>
+    <p class="sources">Zeiten, Preise und Angebote sind saisongebunden und können sich ändern. Quellen: Broschüre S. 7, 12, 19–27, 39; Pressemappe S. 2–4, 12–14. <a href="https://www.speyer.de/">Aktuelle Hinweise der Stadt Speyer ↗</a></p>
+  </details>
+
+  <nav class="route" aria-label="Station direkt auswählen" id="route"></nav>
+  <div id="slides">
+    <section class="station" id="station-1" aria-labelledby="title-1">
+      <div class="eyebrow">01 · Altpörtel · Auftakt</div>
+      <h2 id="title-1" tabindex="-1">Wenn ein Stadttor zum Kino wird</h2>
+      <p class="subtitle">Speyer leuchtet – Licht verbindet</p>
+      <ul class="facts">
+        <li>Willkommen zur 51. Ausgabe! Vom 23. November bis zum 10. Januar reicht die Saison weit über Weihnachten hinaus. Die beiden Dokumente nennen die Ausgabe, erzählen aber keine Gründungsgeschichte des Marktes.</li>
+        <li>Die Broschüre bewirbt das Altpörtel als Deutschlands höchstes Stadttor. Für diesen Spaziergang bleibt ihr unten: Nicht die Aussicht vom Turm, sondern die Fassade selbst ist die Attraktion.</li>
+        <li>Das 3D-Videomapping läuft zum zweiten Mal. Auf die Architektur abgestimmte Animationen lassen die unbewegte Fassade scheinbar räumlich in Bewegung geraten.</li>
+        <li>Zum Programm gehören der „Weihnachtsstern von Speyer“ von PONG.Li Studios / Andreas Siefert und eine weitere Show von François Schwamborn. Die technische Umsetzung übernimmt Lang Medientechnik aus Mannheim.</li>
+        <li>Ab der Dämmerung bis zum Marktschluss erscheinen auch Ausmalbilder aus Speyerer Kitas und Schulen und ein Nikolaus-Glasbild von Georg Brotzler. Diese Projektionen sind von den zeitlich angesetzten Mapping-Shows zu unterscheiden.</li>
+      </ul>
+      <aside class="story"><h3>Zum Erzählen · Die Stadt spielt mit</h3><p>„Heute schaut ihr nicht auf einen Bildschirm, sondern auf ein Stadttor. Und zwischen professioneller Lichtkunst tauchen Bilder auf, die Speyers Kinder ausgemalt haben. Das ist ein schöner Gedanke für den Start: Dieser Markt wird nicht nur für die Stadt gemacht – ein Stück Stadt gestaltet ihn mit.“</p></aside>
+      <p class="practical"><strong>Vor Ort:</strong> Für eine Show einen Platz mit freier Sicht suchen, ohne Durchgänge zu blockieren. Reguläre Beginnzeiten: 18 und 20 Uhr, Fr/Sa auch 21 Uhr; etwa zehn Minuten. Feiertagsausnahmen siehe Besuchshinweise.</p>
+      <p class="directions"><strong>Weiter:</strong> Auf der Maximilianstraße Richtung Dom bis zur Pyramide vor dem Stadthaus.</p>
+      <p class="sources">Broschüre S. 12; Pressemappe S. 2–3.</p>
+      <div class="maplinks"><a href="https://www.google.com/maps/search/?api=1&amp;query=Altp%C3%B6rtel%20Speyer" target="_blank" rel="noopener">Altpörtel auf der Karte ↗</a><a href="altpoertel.html">Separater Turmrundgang →</a></div>
+    </section>
+
+    <section class="station" id="station-2" aria-labelledby="title-2" hidden>
+      <div class="eyebrow">02 · Vor dem Stadthaus</div>
+      <h2 id="title-2" tabindex="-1">Dreizehn Meter Weihnachtsgefühl</h2>
+      <p class="subtitle">Pyramide, Weihnachtswald und Feierabend</p>
+      <ul class="facts">
+        <li>Die Weihnachtspyramide ist 13 Meter hoch. Laut Broschüre wurde sie exklusiv für Speyer gefertigt und ist die größte in Rheinland-Pfalz.</li>
+        <li>Rundherum liegen Weihnachtswald, Wichtelwerkstatt und das Arbeitszimmer des Weihnachtsmanns. Die Pyramide ist deshalb nicht nur Fotomotiv, sondern auch Treffpunkt.</li>
+        <li>Mittwochs gibt es ab 17 Uhr After-Work mit Hunderten Kerzen und Feuerzangenbowle für 5 Euro – ein eigener Rhythmus innerhalb der langen Marktsaison.</li>
+        <li>Bei der Ladies Night erhalten Frauen zu einem Getränk eine Rose. Übereinstimmend genannt werden ab 17 Uhr der 27. November, 4., 11. und 18. Dezember sowie 1. und 8. Januar.</li>
+        <li>Ein paar Meter weiter Richtung Alte Münz steht das Glockentürmchen. Dort sind eigene After-Work-Termine donnerstags ab 17 Uhr angesetzt: 26. November, 3., 10. und 17. Dezember sowie 7. Januar.</li>
+      </ul>
+      <aside class="story"><h3>Zum Erzählen · Kein Wohnzimmermaß</h3><p>„Eine Pyramide kennt man vom Fensterbrett. Hier muss man den Kopf in den Nacken legen. Speyer vergrößert nicht nur den Weihnachtsschmuck, sondern auch die gemeinsame Zeit: Nach Feierabend bleibt man noch stehen, im Januar trifft man sich noch einmal.“</p></aside>
+      <p class="practical"><strong>Für Familien:</strong> Der Weihnachtsmann ist am 26. November und 3. Dezember von 17 bis 18 Uhr an der Pyramide angekündigt. Getränke und Sonderaktionen gelten nur zu den jeweiligen Öffnungs- und Veranstaltungsterminen.</p>
+      <p class="directions"><strong>Weiter:</strong> Zum Geschirrplätzel und dort die Kinderbackstube, Stand 7, suchen.</p>
+      <p class="sources">Broschüre S. 14–17, 28; Pressemappe S. 5–6. Der 23. Dezember wird nur in der Broschüre widersprüchlich als Ladies-Night-Freitag genannt und hier nicht als bestätigter Termin verwendet.</p>
+      <div class="maplinks"><a href="https://www.google.com/maps/search/?api=1&amp;query=Stadthaus%20Speyer%20Maximilianstra%C3%9Fe" target="_blank" rel="noopener">Stadthaus auf der Karte ↗</a></div>
+    </section>
+
+    <section class="station" id="station-3" aria-labelledby="title-3" hidden>
+      <div class="eyebrow">03 · Geschirrplätzel · Stand 7</div>
+      <h2 id="title-3" tabindex="-1">Kleine Hände, große Wirkung</h2>
+      <p class="subtitle">Die Kinderbackstube seit 1991</p>
+      <ul class="facts">
+        <li>Seit 1991 betreibt der Speyerer Kinderschutzbund die Kinderbackstube. Hier bekommen Kinder die Gelegenheit, selbst mitzumachen statt nur zuzuschauen.</li>
+        <li>Die Bäckerei Wilhelmi spendet den Teig. dm unterstützt mit Tüten und Hygieneartikeln; Kinder von NORDPOL haben die Dekoration gestaltet.</li>
+        <li>Die Spenden fließen in Projekte des Kinderschutzbundes für 2026/2027. Hinter dem Duft steht also eine lokale Zusammenarbeit mit einem sozialen Zweck.</li>
+        <li>Das Angebot läuft vom 23. November bis 20. Dezember: werktags 15–18.30 Uhr, am Wochenende 13–18.30 Uhr. Im Januar ist diese Backstube nicht mehr Teil des Programms.</li>
+      </ul>
+      <aside class="story"><h3>Zum Erzählen · Eine andere Marktgeschichte</h3><p>„Über die ersten Jahre des gesamten Marktes geben unsere Quellen keine Auskunft. Aber hier kennen wir einen Anfang: 1991. Seitdem wird aus gespendetem Teig ein gemeinsamer Nachmittag – und aus einer kleinen Spende Hilfe über den Markt hinaus.“</p></aside>
+      <p class="practical"><strong>Mit Kindern:</strong> Teilnahme und freien Platz vor Ort klären; der Rundgang garantiert keinen Backplatz. Für einen kurzen Stopp genügt schon der Blick auf das gemeinsame Werkeln.</p>
+      <p class="directions"><strong>Weiter:</strong> Zur Maximilianstraße 99. Dort befinden sich der Partnerstädtemarkt im Erdgeschoss und davor das Himmelstelefon.</p>
+      <p class="sources">Broschüre S. 14–17; Pressemappe S. 7–8.</p>
+      <div class="maplinks"><a href="https://www.google.com/maps/search/?api=1&amp;query=Geschirrpl%C3%A4tzel%20Speyer" target="_blank" rel="noopener">Geschirrplätzel auf der Karte ↗</a></div>
+    </section>
+
+    <section class="station" id="station-4" aria-labelledby="title-4" hidden>
+      <div class="eyebrow">04 · Maximilianstraße 99</div>
+      <h2 id="title-4" tabindex="-1">Vier Adventswochenenden, vier Partnerstädte</h2>
+      <p class="subtitle">Zu Gast bei Freunden – und bei Konrad Knister</p>
+      <ul class="facts">
+        <li>Den Partnerstädtemarkt gibt es seit 1994. 2026 zieht er ins Erdgeschoss der Maximilianstraße 99. Nicht alle Partnerstädte sind gleichzeitig da: Jedes Adventswochenende hat eigene Gäste.</li>
+        <li><strong>Ravenna:</strong> 28. November 11–18 Uhr, 29. November 13–18 Uhr. Espresso, Sangiovese und Spezialitäten aus der Romagna bringen Italien an die „Max“.</li>
+        <li><strong>Gniezno:</strong> 5./6. Dezember 11–18 Uhr mit polnischen Traditionen. Das kostenlose Ignami-Konzert findet am 5. Dezember um 19 Uhr im Historischen Ratssaal statt.</li>
+        <li><strong>Chartres:</strong> 12./13. Dezember 11–18 Uhr mit französischen Spezialitäten, Wein und Crémant. <strong>Chichester:</strong> 19./20. Dezember 11–18 Uhr, unter anderem mit Apfelpunsch, Kuchen, Marmelade, Quiz und Lebkuchenbemalen.</li>
+        <li>Nach Neujahr folgt ein eigener Termin des Vereins Speyer-Kursk: 2./3. Januar 11–18 Uhr. Die Ausstellung „Speyerer Stadtansichten“ zeigt Ölbilder von Ekaterina Kizilova; die Künstlerin ist an beiden Tagen anwesend.</li>
+      </ul>
+      <aside class="story"><h3>Zum Erzählen · Ein Wichtel auf Abwegen</h3><p>„Ein roter, handgestrickter Schal und ein goldener Knopf: So erkennt man Konrad Knister – jedenfalls in seiner erfundenen Wichtelgeschichte. Mit dem Knopf macht er sich im letzten Moment unsichtbar. Seine Spuren bleiben aber auffindbar: Vom 1. bis 23. Dezember versteckt er sich werktags in teilnehmenden Geschäften und am Wochenende auf dem Markt. Kinder, die seine Zettel entdecken, bekommen eine kleine Überraschung, solange der Vorrat reicht.“</p></aside>
+      <p class="practical"><strong>Wunschpost:</strong> Das Himmelstelefon vor Haus 99 ist werktags von 16 bis 19 Uhr vorgesehen. Wunschbriefkästen stehen hier, an der Schlittschuhbahn und im Hof der Dreifaltigkeitskirche. Partnerstadt-Angebote nur an den oben genannten Tagen einplanen.</p>
+      <p class="directions"><strong>Weiter:</strong> Der Maximilianstraße Richtung Dom zum Historischen Rathaus folgen.</p>
+      <p class="sources">Broschüre S. 14–17, 24–25, 41–42; Pressemappe S. 7–8, 10–11.</p>
+      <div class="maplinks"><a href="https://www.google.com/maps/search/?api=1&amp;query=Maximilianstra%C3%9Fe%2099%20Speyer" target="_blank" rel="noopener">Haus 99 auf der Karte ↗</a></div>
+    </section>
+
+    <section class="station" id="station-5" aria-labelledby="title-5" hidden>
+      <div class="eyebrow">05 · Historisches Rathaus</div>
+      <h2 id="title-5" tabindex="-1">Dreihundert Jahre im Licht</h2>
+      <p class="subtitle">Ein Stadtgeburtstag mitten im Marktprogramm</p>
+      <ul class="facts">
+        <li>Das Historische Rathaus wurde 1726 eingeweiht. Damit wird es 2026 dreihundert Jahre alt – ein belegtes Jubiläum neben der 51. Marktausgabe.</li>
+        <li>Zum Markt ist das Gebäude beleuchtet und als Fotomotiv hervorgehoben. Hier lohnt es sich, das eigene Tempo für einen Moment zu reduzieren und die Fassade anzusehen.</li>
+        <li>Das Rathaus ist zugleich ein praktischer Anlaufpunkt: Im Inneren befindet sich die Erste-Hilfe-Station des ASB.</li>
+        <li>Im Rathausinnenhof beginnt an den Adventswochenenden der Kunsthandwerkermarkt. Der nächste Halt führt deshalb von der repräsentativen Straßenfront in die kleineren Höfe.</li>
+      </ul>
+      <aside class="story"><h3>Zum Erzählen · Zwei verschiedene Zahlen</h3><p>„51 und 300 – beide Zahlen gehören zu diesem Abend, aber sie erzählen nicht dasselbe. Der Markt zählt seine Ausgaben, das Rathaus seine Jahre seit der Einweihung. Das Licht verbindet für einen Moment eine lange Stadtgeschichte mit einer kurzen, wiederkehrenden Saison.“</p></aside>
+      <p class="practical"><strong>Fotostopp:</strong> Ein Blick auf die beleuchtete Fassade funktioniert auch außerhalb der Kunsthandwerkerzeiten; ein geöffneter Innenhof oder Innenraum ist damit nicht zugesagt. Bei medizinischer Hilfe den ASB-Anlaufpunkt im Rathaus aufsuchen.</p>
+      <p class="directions"><strong>Weiter:</strong> Zu den ausgeschilderten Marktbereichen im Rathausinnenhof und Kulturhof. Sind sie geschlossen, bleibt draußen und lest die nächste Station dort.</p>
+      <p class="sources">Pressemappe S. 3, 9, 14; Broschüre S. 19–23.</p>
+      <div class="maplinks"><a href="https://www.google.com/maps/search/?api=1&amp;query=Historisches%20Rathaus%20Speyer" target="_blank" rel="noopener">Rathaus auf der Karte ↗</a></div>
+    </section>
+
+    <section class="station" id="station-6" aria-labelledby="title-6" hidden>
+      <div class="eyebrow">06 · Rathausinnenhof und Kulturhof</div>
+      <h2 id="title-6" tabindex="-1">Drucken, formen, verschenken</h2>
+      <p class="subtitle">Die 20. Ausgabe des Kunsthandwerkermarkts</p>
+      <ul class="facts">
+        <li>Der Kunsthandwerkermarkt wurde 2006 gegründet; die Pressemappe bezeichnet 2026 ausdrücklich als seine 20. Ausgabe. Diese beiden Angaben werden hier übernommen, ohne daraus eine lückenlose jährliche Folge abzuleiten.</li>
+        <li>Schmuck, Holz, Keramik, Textilien, Papier und handgemachte Seifen füllen die Höfe. Hier geht es um die Herstellungsweise ebenso wie um das fertige Geschenk.</li>
+        <li>Die Winkeldruckerey ist am ersten und dritten Adventswochenende im Kulturhof dabei. Sie zeigt traditionelle analoge Druckkunst und ausgewählte Druckarbeiten – ein Anlass, dem Entstehen eines Bildes zuzusehen.</li>
+        <li>Marktwochenenden: 27.–29. November, 4.–6., 11.–13. und 18.–20. Dezember. Freitags 16–20 Uhr, samstags und sonntags 11–20 Uhr.</li>
+      </ul>
+      <aside class="story"><h3>Zum Erzählen · Vom Licht zum Papier</h3><p>„Am Altpörtel wandern digitale Bilder über Stein. Hier wird ein Bild durch Material, Farbe und Handarbeit greifbar. Zwei sehr verschiedene Wege, etwas sichtbar zu machen – und beide passen in denselben kleinen Spaziergang.“</p></aside>
+      <p class="practical"><strong>Vor Ort:</strong> Die Winkeldruckerey nicht für jedes Wochenende versprechen. Nach dem 20. Dezember ist der Kunsthandwerkermarkt beendet, auch wenn der Hauptmarkt noch weiterläuft. Vorführungen richten sich nach dem Betrieb am Stand.</p>
+      <p class="directions"><strong>Weiter:</strong> Die Höfe verlassen und zur Dreifaltigkeitskirche in der Großen Himmelsgasse gehen; dort den ausgeschilderten Zugang zum Weihnachtsdorf suchen.</p>
+      <p class="sources">Broschüre S. 19–23; Pressemappe S. 9.</p>
+      <div class="maplinks"><a href="https://www.google.com/maps/search/?api=1&amp;query=Kulturhof%20Speyer" target="_blank" rel="noopener">Kulturhof auf der Karte ↗</a></div>
+    </section>
+
+    <section class="station" id="station-7" aria-labelledby="title-7" hidden>
+      <div class="eyebrow">07 · Hof der Dreifaltigkeitskirche</div>
+      <h2 id="title-7" tabindex="-1">Ein Dorf hinter der Straße</h2>
+      <p class="subtitle">Lichter, Holzhütten und eine kleine Pause</p>
+      <ul class="facts">
+        <li>Im Hof der Dreifaltigkeitskirche liegt ein Weihnachtsdorf mit Lichtern und Holzhütten. Der Boden ist mit Holzschnitzeln ausgelegt: ein anderer Raum als die offene Maximilianstraße.</li>
+        <li>Regionale Speisen, Waffeln sowie alkoholische und alkoholfreie Getränke machen diesen Ort zu einer möglichen Pause, bevor der Rundgang zum Altpörtel zurückführt.</li>
+        <li>Auch hier steht ein Wunschbriefkasten. Familien müssen also nicht bis zum Himmelstelefon zurück, um ihre Weihnachtspost abzugeben.</li>
+        <li>Wer noch einen anderen Hof kennenlernen möchte: KlosterGlühen findet im Hof der ehemaligen Kirche St. Ludwig statt. Es ist ein Zusatzangebot mit eigenem Programm, kein verpflichtender Tourhalt.</li>
+      </ul>
+      <aside class="story"><h3>Zum Erzählen · Der Markt hat Seitentüren</h3><p>„Auf der großen Straße sieht man vor allem das Ganze: Lichter, Stände, Menschen. Ein Hof verändert die Perspektive. Aus dem Stadtmarkt wird ein kleines Dorf. Hier darf die Tour für einen Moment Pause machen – ein Gespräch ist schließlich auch eine Station.“</p></aside>
+      <p class="practical"><strong>Pause:</strong> Öffnung des Weihnachtsdorfs und Zugang vor Ort prüfen; die Quellen geben hierfür keine eigene vollständige Feiertagstabelle an. Holzschnitzel und Gedränge bei der Wegeplanung berücksichtigen. <a href="https://www.klostergluehen.de/" target="_blank" rel="noopener">Separates Programm von KlosterGlühen ↗</a></p>
+      <p class="directions"><strong>Weiter:</strong> Zur Maximilianstraße zurück und westwärts zum Altpörtel. Unterwegs bleibt Zeit für die Stände, die ihr auf dem Hinweg ausgelassen habt.</p>
+      <p class="sources">Broschüre, Standübersicht S. 8–11 und Kinderprogramm S. 14–17; Pressemappe S. 7–8.</p>
+      <div class="maplinks"><a href="https://www.google.com/maps/search/?api=1&amp;query=Dreifaltigkeitskirche%20Speyer%20Gro%C3%9Fe%20Himmelsgasse" target="_blank" rel="noopener">Dreifaltigkeitskirche auf der Karte ↗</a></div>
+    </section>
+
+    <section class="station" id="station-8" aria-labelledby="title-8" hidden>
+      <div class="eyebrow">08 · Zurück am Altpörtel · Stand 51</div>
+      <h2 id="title-8" tabindex="-1">Winter ohne gefrorenes Wasser</h2>
+      <p class="subtitle">Schlittschuhe, Baumstriezel und ein letzter Blick</p>
+      <ul class="facts">
+        <li>Die etwa 20 × 10 Meter große Schlittschuhbahn verwendet synthetisches „Stellar Glice“. Es ist keine gefrorene Wasserfläche – Wintervergnügen und Materialtechnik treffen hier zusammen.</li>
+        <li>Ungefähr 300 Paar Leihschuhe stehen bereit; eigene Schlittschuhe sind erlaubt, Anfängerhilfen vorhanden. Tagesticket: Erwachsene 6 Euro, Kinder bis einschließlich zehn Jahre 5 Euro; Schuhverleih zusätzlich 5 Euro.</li>
+        <li>Eine Eisstockbahn lässt sich für Gruppen bis zehn Personen buchen: 180 Euro inklusive Mehrwertsteuer für 60 Minuten, einschließlich Material, Einführung und Betreuung.</li>
+        <li>Die Pressemappe nennt insgesamt 30 Verkaufsstände und 21 gastronomische Stände. In der Broschüre hat Baumstriezel die Standnummer 57 – eine Standnummer ist aber kein Beleg für einen zusätzlichen Stand außerhalb dieser Gesamtzahlen.</li>
+        <li>Wenn die nächste Mapping-Show in euren Abend passt, endet der Rundgang mit dem Blick nach oben. Ansonsten bleibt der Markt auch ohne Vorführung ein Neujahrsmarkt bis zum 10. Januar.</li>
+      </ul>
+      <aside class="story"><h3>Zum Erzählen · Was bleibt?</h3><p>„Wir sind wieder am Tor. Dazwischen lagen Kinderbilder, gespendeter Teig, Partnerstädte, ein dreihundertjähriges Rathaus und Druckkunst zum Anfassen. Speyers Weihnachtsmarkt erzählt nicht nur von Weihnachten. Er erzählt davon, wie eine Stadt gemeinsam einen Winterabend gestaltet.“</p></aside>
+      <p class="practical"><strong>Ausklang:</strong> Die Bahn hat die gewöhnlichen Markt- und Feiertagszeiten aus den Besuchshinweisen. Verfügbarkeit und Gruppenbuchungen beim Betreiber prüfen: <a href="https://www.schlittschuhbahn-altpoertel.de/" target="_blank" rel="noopener">Schlittschuhbahn am Altpörtel ↗</a>. Wer nicht laufen möchte, bleibt am Rand und beobachtet.</p>
+      <p class="directions"><strong>Ziel erreicht:</strong> Am Altpörtel endet die Runde. Für einen zweiten Blick lassen sich alle Stationen über die nummerierten Schaltflächen erneut öffnen.</p>
+      <p class="sources">Broschüre S. 8–12, 27; Pressemappe S. 2, 4.</p>
+      <div class="maplinks"><a href="https://www.google.com/maps/search/?api=1&amp;query=Schlittschuhbahn%20Altp%C3%B6rtel%20Speyer" target="_blank" rel="noopener">Schlittschuhbahn auf der Karte ↗</a></div>
+    </section>
+  </div>
+  <div class="nav" id="navigation" hidden>
+    <button id="prevBtn" type="button" disabled>‹ Zurück</button>
+    <span id="counter" role="status" aria-live="polite">1 / 8</span>
+    <button id="nextBtn" type="button">Weiter ›</button>
+  </div>
+  <noscript><p>Ohne JavaScript werden alle acht Stationen untereinander angezeigt.</p></noscript>
+  <footer>
+    <details>
+      <summary>Quellen und redaktionelle Hinweise</summary>
+      <p>Grundlage sind die bereitgestellten offiziellen Dokumente „Broschüre Weihnachts- und Neujahrsmarkt 2026–2027“ (44 Seiten) und „Pressemappe Weihnachts- und Neujahrsmarkt 2026–2027“ (15 Seiten, datiert 4. November 2026). Seitenangaben beziehen sich auf die PDF-Seiten. Die Erzähltexte dieses Rundgangs sind neu formuliert; es werden keine Fotos aus den Dokumenten übernommen.</p>
+      <p>Dies ist ein selbstgeführter Rundgang, kein offizielles Veranstaltungsprogramm. Nicht belegte Markt-Ursprungsgeschichten und widersprüchliche Detailtermine werden nicht ergänzt. Konrad Knister ist eine Spielfigur, keine historische Person. Termine und Preise gelten ausschließlich für die veröffentlichte Saison 2026–2027 und stehen unter Änderungsvorbehalt.</p>
+    </details>
+  </footer>
+</main>
+<script>
+const stations = Array.from(document.querySelectorAll('.station'));
+const route = document.getElementById('route');
+const prevBtn = document.getElementById('prevBtn');
+const nextBtn = document.getElementById('nextBtn');
+let current = 0;
+
+stations.forEach((station, i) => {
+  const button = document.createElement('button');
+  button.type = 'button';
+  button.textContent = i + 1;
+  button.setAttribute('aria-label', `${i + 1}: ${station.querySelector('h2').textContent}`);
+  button.setAttribute('aria-controls', station.id);
+  button.addEventListener('click', () => show(i));
+  route.appendChild(button);
+});
+
+function render(focus = false) {
+  stations.forEach((station, i) => { station.hidden = i !== current; });
+  Array.from(route.children).forEach((button, i) => {
+    button.classList.toggle('done', i < current);
+    if (i === current) button.setAttribute('aria-current', 'step');
+    else button.removeAttribute('aria-current');
+  });
+  prevBtn.disabled = current === 0;
+  nextBtn.disabled = current === stations.length - 1;
+  document.getElementById('counter').textContent = `${current + 1} / ${stations.length}`;
+  if (focus) stations[current].querySelector('h2').focus();
+}
+
+function show(index) {
+  if (index < 0 || index >= stations.length) return;
+  current = index;
+  render(true);
+}
+
+prevBtn.addEventListener('click', () => show(current - 1));
+nextBtn.addEventListener('click', () => show(current + 1));
+document.addEventListener('keydown', event => {
+  if (event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return;
+  if (event.target.closest('button, a, summary, input, textarea, select, [contenteditable]')) return;
+  if (event.key === 'ArrowRight') { event.preventDefault(); show(current + 1); }
+  if (event.key === 'ArrowLeft') { event.preventDefault(); show(current - 1); }
+});
+document.getElementById('navigation').hidden = false;
+render();
+</script>
+</body>
+</html>
